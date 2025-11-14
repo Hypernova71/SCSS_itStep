@@ -1,0 +1,17 @@
+@mixin text-style($fw, $fz, $ln, $cl) {
+    font-weight: $fw;
+    font-size: $fz;
+    line-height: $ln;
+    color: $cl;
+    font-family: $font-main;
+}
+%flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+@mixin block-style ($w,$h, $bg) {
+    width: $w;
+    height: $h;
+    background-color: $bg;
+}

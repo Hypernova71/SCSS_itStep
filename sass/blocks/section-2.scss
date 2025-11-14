@@ -1,0 +1,49 @@
+.section-2 {
+    @include block-style(858px, 766px, none);
+    margin: auto;
+}
+
+.section2--top {
+    @include block-style(152px, 60px, none);
+}
+
+.st2-p {
+    @include text-style(400, 22px, none, $main-color);
+}
+
+.section--block {
+    @include block-style(858px, 204px, none);
+    @extend %flex;
+    border-bottom: 1px solid #E0E0E0 ;
+}
+
+.section-block--txt {
+    @include block-style(594px, 204px, none);
+}
+
+.sbt-h3 {
+    @include text-style(700, 30px, none, $main-color);
+}
+
+.sbt-box {
+    @include block-style(452px, 60px, none);
+    margin-top: 20px;
+}
+
+.sbt-button {
+    @include block-style(62px, 25px, $button-color);
+    border-radius: 16px;
+    @include text-style(900, 18px, none, white);
+}
+
+.sbt-a {
+    @include text-style(400, 20px, none, $secondory-color);
+    padding-left: 36px;
+}
+
+.sbt-p {
+    @include text-style(400, 16px, none, $main-color);
+}
+.sbsb{
+    margin-top: 31px;
+}

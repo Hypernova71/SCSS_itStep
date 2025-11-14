@@ -1,0 +1,52 @@
+.section {
+    @include block-style(1152px,392px, #EDF7FA);
+    margin: auto;
+}
+.section--top {
+    @include block-style(856px,60px, none);
+    @extend %flex;
+    margin: 22px auto;
+}
+.sp-p {
+    @include text-style(400, 22px, 136%,$main-color);
+}
+.sp-a {
+    @include text-style(400, 16px, none,blue);
+
+}
+.section--boxes{
+    @include block-style(856px,295px, none);
+    @extend %flex;
+    margin: auto;
+}
+.section--left {
+    @include block-style(418px,295px, none);
+    padding-left: 23px;
+}
+.section-left--h3 {
+    @include text-style(700, 26px, none,$main-color);
+    padding-top: 26px;
+}
+.section-left--txtbox {
+    @extend %flex;
+    @include block-style(372px,34px, none);
+    margin-top: 26px;
+}
+.sl-txt1 {
+    @include text-style(400, 18px, none,$main-color);
+}
+.sl-txt2 {
+    @include text-style(400, 18px, none,$main-color);
+    @include block-style(239px,21px, none);
+    border-left: 1px solid black;
+    padding-left: 25px;
+}
+.sl-p2 {
+    @include text-style(400, 16px, none,$main-color);
+    padding-top: 21px;
+    width: 368px;
+}
+.section--right {
+    @include block-style(418px,295px, none);
+    padding-left: 23px;
+}

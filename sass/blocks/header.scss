@@ -1,0 +1,40 @@
+.header {
+    @include block-style(1152px,558px, none);
+    margin: 27px auto;
+}
+.header--top {
+    padding-left: 856px;
+}
+.header-nav {
+    @include block-style(236px,43px,none);
+}
+.header--nav-menu {
+    @extend %flex;
+    width: 236px;
+}
+.header--nav-link {
+    @include text-style(500, 20px, 29.38px,$main-color);
+}
+.header--mid{
+    @include block-style(855px,243px, none);
+    margin: 40px auto;
+    @extend %flex;
+}
+.header-mid--left {
+    @include block-style(506px,211px,none);
+}
+
+.header-mid--h1 {
+    @include text-style(700, 44px, none,$main-color);
+}
+.header-mid--p {
+    @include text-style(400, 16px, none,$main-color);
+    padding-top: 40px;
+}
+.header-mid--button{
+    @include block-style(208px,47px,$accent-color);
+    @include text-style(500, 20px, none ,white);
+    border-radius: 2px;
+    margin-top: 38px;
+    margin-left: 148px;
+}

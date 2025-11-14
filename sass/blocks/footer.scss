@@ -1,0 +1,15 @@
+footer{
+    @include block-style(1152px, 182px, none);
+    margin: 134px auto;
+}
+.footer-b{
+    @include block-style(232px, 30px, none);
+    @extend %flex;
+    
+    margin: auto;
+}
+.footer-p{
+    @include text-style(400, 14px, none, $main-color);
+    padding-top: 26px;
+    padding-left: 464px;
+}
